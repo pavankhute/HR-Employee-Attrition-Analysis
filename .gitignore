@@ -1,0 +1,24 @@
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
+
+# Virtual environments
+venv/
+.venv/
+
+# Environment variables and credentials
+.env
+*.pem
+*.key
+
+# Temporary files
+*.log
+*.tmp
+.DS_Store
+
+# Power BI temporary lock files
+~$*.pbix
